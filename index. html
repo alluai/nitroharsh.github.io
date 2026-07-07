@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NitroHarsh | Gaming & Tech</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>NitroHarsh</h1>
+  <p>Gaming & Tech</p>
+</header>
+
+<section class="hero">
+  <h2>Welcome to NitroHarsh</h2>
+
+  <p>
+    Gaming, Tech, Tips, Tricks, Android Games,
+    AI Tools and much more.
+  </p>
+
+  <a href="https://youtube.com/@nitroharsh?si=x2-_0l1hiIicC__Y" target="_blank">
+    <button>Subscribe Now</button>
+  </a>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

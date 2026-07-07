@@ -1,0 +1,7 @@
+// NitroHarsh Website
+
+console.log("Welcome to NitroHarsh Website!");
+
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("Website Loaded Successfully!");
+});
